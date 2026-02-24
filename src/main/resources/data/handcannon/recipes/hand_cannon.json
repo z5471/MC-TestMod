@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " II",
+    "SI ",
+    "G  "
+  ],
+  "key": {
+    "I": {"item": "minecraft:iron_ingot"},
+    "S": {"item": "minecraft:flint"},
+    "G": {"item": "minecraft:gunpowder"}
+  },
+  "result": {
+    "item": "handcannon:hand_cannon"
+  }
+}
